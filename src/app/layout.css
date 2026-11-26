@@ -168,57 +168,6 @@ main{
     font-size: 18pt;
 }
 
-.card{
-    display: flex;
-    flex-direction: column;
-    width: 300px;
-    max-height: fit-content;
-    font-size: 12pt;
-    line-height: 1.5em;
-    margin-right: 20px;
-    padding: 1em;
-    background-color: rgb(206, 40, 62);
-    border-radius: 1em;
-    color: rgb(230, 230, 230);
-}
-
-
-.card label{
-    margin-top: 10px;
-}
-
-
-.card input[type=text]{
-    font-size: 12pt;
-    padding: 0.4em 0.8em;
-    background-color: rgb(230, 230, 230);
-    border: 0;
-    border-radius: 1em;
-    color: rgb(44, 44, 44);
-}
-
-
-.card input[type=submit]{
-    margin-top: 30px;
-    width: max-content;
-    position: relative;
-    align-self: flex-end;
-    padding: 0.5em;
-    border: 0;
-    border-radius: 50px;
-    background-color: rgb(18, 164, 201);
-}
-
-
-input[type=submit]{
-    cursor: pointer;
-}
-
-
-.ativo{
-    filter: saturate(100%);
-}
-
 
 .botao_foco{
     background-color: rgb(102, 236, 192);
