@@ -1,22 +1,13 @@
-import Link from "next/link";
-import { Bebas_Neue, Barlow_Condensed} from "next/font/google";
-import { BotaoNav } from "./botao-navegacao";
+import {texto} from "../fonts/fonts";
 
 
-const bebas = Bebas_Neue({
-  weight: "400"
-});
-
-export function Menu({children}:any){
+export function Menu(){
     return(
      <nav>
-        <span className="saudacao">{children}</span>
-
-        <div className="opcoes">
-          <BotaoNav destino="/">INÍCIO</BotaoNav>
-          <BotaoNav destino="/noticias">ACOMPANHE</BotaoNav>
-          <BotaoNav destino="/suporte">AJUDA</BotaoNav>
-        </div>
-      </nav>
+      <button className={texto.className}>Tabela</button>
+      <button className={texto.className}>Classificação</button>
+      <button className={texto.className}>Regras</button>
+      <button className={texto.className}>Suporte</button>
+     </nav>
     )
 }

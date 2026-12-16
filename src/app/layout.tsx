@@ -1,12 +1,7 @@
 import type { Metadata } from "next";
-import {Barlow_Condensed} from "next/font/google";
 import "./globals.css";
 import "./layout.css";
-
-const barlowCondBlack = Barlow_Condensed({
-  weight: "700"
-});
-
+import { texto } from "./fonts/fonts";
 
 export const metadata: Metadata = {
   title: "Intercolegial RMC",
@@ -16,7 +11,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en">
-      <body className={barlowCondBlack.className}>{children}</body>
+      <body className={texto.className}>{children}</body>
     </html>
   );
 }
