@@ -1,7 +1,7 @@
-import {texto, titulos} from "../fonts/fonts";
+import { texto } from "../fonts/fonts";
 import { Menu } from "./menu";
 
-export function Rodape({ children }:{ children: React.ReactNode}){
+export function Rodape(){
     return(
         <footer>
             <button className={texto.className}> Seta Esq </button>
