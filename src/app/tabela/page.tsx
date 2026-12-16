@@ -1,6 +1,6 @@
 import { titulos } from "../fonts/fonts";
 
-export function Tabela({ children, titulo }:{ children: React.ReactNode; titulo: string }) {
+export default function Tabela({ children, titulo }:{ children: React.ReactNode; titulo: string }) {
     return(
         <main>
             <section className="tabela">
